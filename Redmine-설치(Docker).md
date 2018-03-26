@@ -52,3 +52,17 @@ services:
                - --character-set-server=utf8mb4
                - --collation-server=utf8mb4_unicode_ci
 ```
+docker container 생성 및 기동
+```
+$ sudo docker-compose up -d
+$ sudo docker ps -a
+```
+docker container 접근
+```
+$ sudo docker exec -it redmine bash
+$ sudo docker exec -it docker_db_1 bash
+```
+MySQL 전체 백업
+```
+$ sudo docker exec docker_db_1 sh -c 'exec mysqldump --all-databases -uroot -p"$MYSQL_ROOT_PASSWORD"' > ~/docker/redmine/db/all-databases.sql
+```

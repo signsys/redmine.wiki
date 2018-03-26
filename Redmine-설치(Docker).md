@@ -7,7 +7,7 @@ $ sudo docker pull mysql
 
 docker-compose.yml 작성
 
-`
+```
 version: '3.1'
 
 services:
@@ -35,5 +35,4 @@ services:
           command:
                - --character-set-server=utf8mb4
                - --collation-server=utf8mb4_unicode_ci
-
-`
+```

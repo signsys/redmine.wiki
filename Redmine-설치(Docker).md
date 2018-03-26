@@ -6,6 +6,9 @@ $ sudo docker pull mysql
 ```
 
 docker-compose.yml 작성
+```
+$ vi docker-compose.yml
+```
 
 ```
 version: '3.1'

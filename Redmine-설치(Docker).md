@@ -3,24 +3,21 @@ Docker 이미지(Redmine, MySQL) 다운로드
 $ sudo docker pull redmine
 $ sudo docker pull mysql
 ```
-Docker 디렉토리 생성
+Docker 및 Redmine 디렉토리 생성
 ```
-$ cd ~
-$ mkdir docker
+$ cd /srv
+$ sudo mkdir docker
 $ cd docker
-```
-Redmine 업로드/DB백업 디렉토리 생성
-```
-$ mkdir redmine
+$ sudo mkdir redmine
 $ cd redmine
-$ mkdir files
-$ mkdir db
-$ cd ~/docker
+$ sudo mkdir files
+$ sudo mkdir db
 ```
 
 docker-compose.yml 작성
 ```
-$ vi docker-compose.yml
+$ cd /srv/docker
+$ sudo vi docker-compose.yml
 ```
 
 ```

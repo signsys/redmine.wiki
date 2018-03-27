@@ -10,14 +10,18 @@ $ sudo mkdir docker
 $ cd docker
 $ sudo mkdir redmine
 $ cd redmine
-$ sudo mkdir files
 $ sudo mkdir db
 $ sudo chmod 757 db
+$ sudo mkdir files
+$ sudo mkdir plugins
+$ sudo mkdir public
+$ cd public
+$ sudo mkdir themes
+$ cd /srv/docker
 ```
 
 docker-compose.yml 작성
 ```
-$ cd /srv/docker
 $ sudo vi docker-compose.yml
 ```
 

@@ -12,6 +12,7 @@ $ sudo mkdir redmine
 $ cd redmine
 $ sudo mkdir files
 $ sudo mkdir db
+$ sudo chmod 757 db
 ```
 
 docker-compose.yml 작성

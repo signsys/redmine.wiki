@@ -61,5 +61,11 @@ $ sudo docker exec -it docker_db_1 bash
 ```
 MySQL 전체 백업
 ```
-$ sudo docker exec docker_db_1 sh -c 'exec mysqldump --all-databases -uroot -p"$MYSQL_ROOT_PASSWORD"' > ~/docker/redmine/db/all-databases.sql
+$ sudo docker exec docker_db_1 sh -c 'exec mysqldump --all-databases -uroot -p"$MYSQL_ROOT_PASSWORD"' > /srv/docker/redmine/db/all-databases.sql
+```
+MySQL 전체 복구
+```
+$ sudo docker cp /srv/docker/redmine/db/all-databases.sql docker_db_1:/
+$ sudo docker exec -it docker_db_1 bash
+# mysql -uroot -p < all-databases.sql
 ```

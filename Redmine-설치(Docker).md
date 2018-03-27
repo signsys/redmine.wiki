@@ -9,24 +9,14 @@ $ cd /srv
 $ sudo mkdir docker
 $ cd docker
 $ sudo mkdir redmine
-$ cd redmine
-$ sudo mkdir db
-$ sudo chmod 757 db
-$ sudo mkdir files
-$ sudo mkdir plugins
-$ sudo mkdir public
-$ cd public
-$ sudo mkdir themes
-$ cd /srv/docker
 ```
 
 docker-compose.yml 작성
 ```
 $ sudo vi docker-compose.yml
 ```
-
 ```
-version: '3.1'
+version: '3.2'
 
 services:
      redmine:
@@ -38,7 +28,7 @@ services:
           volumes:
                - ./redmine/files:/usr/src/redmine/files
                - ./redmine/plugins:/usr/src/redmine/plugins
-               - ./redmine/public/themes:/usr/src/redmine/public/themes
+               - ./redmine/themes:/usr/src/redmine/public/themes
           environment:
                REDMINE_DB_MYSQL: db
                REDMINE_DB_PASSWORD: redmine
@@ -49,6 +39,8 @@ services:
           restart: always
           ports:
                - 3306:3306
+          volumes:
+               - ./redmine/db:/var/lib/mysql
           environment:
                MYSQL_ROOT_PASSWORD: redmine
                MYSQL_DATABASE: redmine
@@ -65,6 +57,10 @@ docker container 접근
 ```
 $ sudo docker exec -it redmine bash
 $ sudo docker exec -it docker_db_1 bash
+```
+SMTP 설정(gmail) 파일 복사
+```
+$ sudo docker cp /srv/docker/configuration.yml redmine:/usr/src/redmine/config/
 ```
 MySQL 전체 백업
 ```

@@ -76,10 +76,3 @@ $ sudo docker cp /srv/docker/redmine/db/all-databases.sql docker_db_1:/
 $ sudo docker exec -it docker_db_1 bash
 # mysql -uroot -p < all-databases.sql
 ```
-SMTP 설정
-```
-$ sudo docker exec -it redmine bash
-# cd /usr/src/redmine/config
-# cp configuration.yml.example configuration.yml
-# sudo vi configuration.yml
-```

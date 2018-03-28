@@ -67,6 +67,20 @@ $ sudo docker cp ./configuration.yml redmine:/usr/src/redmine/config/
 $ sudo docker-compose stop
 $ sudo docker-compose start
 ```
+configuration.yml 파일 하단의 수정내용(production: 아래 gmail 관련 설정 추가)
+```
+production:
+  email_delivery:
+    delivery_method: :smtp
+    smtp_settings:
+      enable_starttls_auto: true
+      address: "smtp.gmail.com"
+      port: 587
+      domain: "smtp.gmail.com" # 'your.domain.com' for GoogleApps
+      authentication: :plain
+      user_name: "innodis.main@gmail.com"
+      password: "dlsheltm"
+```
 MySQL 전체 백업
 ```
 $ cd ~

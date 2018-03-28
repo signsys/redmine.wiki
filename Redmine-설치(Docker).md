@@ -58,14 +58,13 @@ docker container 접근
 $ sudo docker exec -it redmine bash
 $ sudo docker exec -it docker_db_1 bash
 ```
-SMTP 설정파일(configuration.yml) 수정 및 복사
+SMTP 설정파일(configuration.yml) 수정 및 복사 (삽질하지 말고 Gmail)
 ```
 $ cd /srv/docker
 $ sudo docker cp redmine:/usr/src/redmine/config/configuration.yml.example ./configuration.yml
 $ sudo vi configuration.yml
 $ sudo docker cp ./configuration.yml redmine:/usr/src/redmine/config/
-$ sudo docker-compose stop
-$ sudo docker-compose start
+$ sudo docker-compose restart
 ```
 MySQL 전체 백업
 ```

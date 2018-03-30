@@ -9,6 +9,7 @@ $ cd /srv
 $ sudo mkdir docker
 $ cd docker
 $ sudo mkdir redmine
+$ sudo chmod 757 redmine
 ```
 
 docker-compose.yml 작성

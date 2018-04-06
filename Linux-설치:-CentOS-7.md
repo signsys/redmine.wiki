@@ -7,5 +7,5 @@
 방화벽 열기
 ~~~
 $ sudo firewall-cmd --permanent --zone=public --add-port=3000/tcp
-$ sudo firewall-cmd --reload​
+$ sudo firewall-cmd --reload
 ~~~

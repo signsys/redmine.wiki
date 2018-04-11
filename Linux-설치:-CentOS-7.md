@@ -18,3 +18,7 @@ $ sudo service network restart
 $ sudo firewall-cmd --permanent --zone=public --add-port=3000/tcp
 $ sudo firewall-cmd --reload
 ~~~
+하드디스크 추가  
+http://zero-gravity.tistory.com/297
+
+

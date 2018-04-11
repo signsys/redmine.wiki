@@ -9,6 +9,7 @@ $ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/do
 $ sudo yum install -y docker-ce
 $ sudo systemctl start docker
 $ sudo docker run hello-world
+$ sudo systemctl enable docker
 ~~~
 Linux에 Docker Compose 설치
 ~~~

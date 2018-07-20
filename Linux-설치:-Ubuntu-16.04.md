@@ -1,3 +1,18 @@
+Ubuntu 고정IP 설정
+```
+$ sudo vi /etc/network/inetrfaces
+```
+수정사항
+```
+auto eth0
+iface eth0 inet static
+address 172.16.0.50
+netmask 255.255.0.0
+gateway 172.16.0.1
+dns-nameservers 8.8.8.8
+```
+
+
 Ubuntu 저장소(repository) 변경하기
 
 ```

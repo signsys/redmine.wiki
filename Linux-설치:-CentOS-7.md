@@ -27,7 +27,7 @@ $ sudo passwd sigadmin
 
 sudo group에 추가
 ```
-$ sudo usermod -aG sudo sigadmin
+$ sudo usermod -aG wheel sigadmin
 ```
 하드디스크 추가  
 http://zero-gravity.tistory.com/297

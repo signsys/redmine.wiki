@@ -40,6 +40,7 @@ $ sudo apt-get install ssh (server와 client 동시 설치)
 user 추가
 ```
 $ sudo adduser sigadmin
+$ sudo passwd sigadmin
 ```
 
 sudo group에 추가

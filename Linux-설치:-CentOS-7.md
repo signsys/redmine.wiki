@@ -18,6 +18,17 @@ $ sudo service network restart
 $ sudo firewall-cmd --permanent --zone=public --add-port=3000/tcp
 $ sudo firewall-cmd --reload
 ~~~
+
+user 추가
+```
+$ sudo adduser sigadmin
+$ sudo passwd sigadmin
+```
+
+sudo group에 추가
+```
+$ sudo usermod -aG sudo sigadmin
+```
 하드디스크 추가  
 http://zero-gravity.tistory.com/297
 
